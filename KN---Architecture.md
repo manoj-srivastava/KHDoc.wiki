@@ -1,3 +1,3 @@
 #### Logical Architecture Diagram -
 
-![Logical Architecture](/Images/logicalarchitecture.png)
+![Logical Architecture](Images/logicalarchitecture.png)
