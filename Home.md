@@ -11,29 +11,27 @@ KPI data rollup to visualize organization view.
 Maturity trend indicator to highlight positive or negative trend
 
 ### Supported Tools
-
 <html>
 <body>
 <!--StartFragment-->
 
-# | Tool | Logo | Category | Version(s) verified
--- | -- | -- | -- | --
-1 | Jenkins |   | Build, Deploy, Test | v2.73
+  | Tool | Category | Version(s) verified
+-- | -- | -- | --
+1 | Jenkins | Build, Deploy, Test | v2.73
 2 | Jenkins-codequality | Build, Deploy, Test |  
-3 | Sonar |   | Build, Deploy, Test | v6.3 to 8.x
-4 | JIRA |   | Project Management & Collaboration | v7.2.9
-5 | Bitbucket |   | Source Code Management | v4.14.5
-6 | MS Excel |   | Offline Data Upload | Excel 2016
-7 | Zephyr |   | Zephyr JIRA plugin as source for test case management |  
-8 | Test Management for Jira (TM4J, formerly ATM) |   | TM4J JIRA plugin as source for test case management |  
-9 | Bamboo |   | Build, Deploy, Test |  
-10 | TeamCity |   | Build, Deploy, Test |  
-11 | NewRelic |   | Application monitoring |  
-12 | Azure Boards |   | Project Management & Collaboration |  
-13 | Azure Repos |   | Source Code Management |  
-14 | Azure Pipeline |   | Build, Deploy, Test |  
+3 | Sonar | Build, Deploy, Test | v6.3 to 8.x
+4 | JIRA | Project Management & Collaboration | v7.2.9
+5 | Bitbucket Enterprizes and Cloud | Source Code Management | v4.14.5
+6 | Github | Source Code Management |  
+7 | GitLab | Source Code Management |  
+8 | Zephyr | Zephyr JIRA plugin as source for test case management |  
+9 | Test Management for Jira (TM4J, formerly ATM) | TM4J JIRA plugin as source for test case management |  
+10 | Bamboo | Build, Deploy, Test |  
+11 | TeamCity | Build, Deploy, Test |  
+12 | Azure Boards | Project Management & Collaboration |  
+13 | Azure Repos | Source Code Management |  
+14 | Azure Pipeline | Build, Deploy, Test |  
 
 <!--EndFragment-->
 </body>
 </html>
-
